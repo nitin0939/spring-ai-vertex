@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: spring-ai-vertex
+
+  ai:
+    vertex:
+      ai:
+        gemini:
+          project-id: ${VERTEX_AI_PROJECT_ID}
+          location: us-central1
+          chat:
+            options:
+              model: gemini-2.5-flash
